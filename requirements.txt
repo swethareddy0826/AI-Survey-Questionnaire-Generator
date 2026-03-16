@@ -1,0 +1,7 @@
+streamlit
+groq
+pandas
+plotly
+matplotlib
+pymupdf
+python-dotenv
